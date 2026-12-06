@@ -424,7 +424,7 @@ void InteractiveGrid3D::_scan_environnement_custom_data() {
 						godot::Ref<CustomCellData> custom_cell_data;
 
 						for (int index = 0; index < data.custom_cell_data.size(); index++) {
-							custom_cell_data = data.custom_cell_data.get(index);
+							custom_cell_data = data.custom_cell_data[index];
 
 							if (!collision_object) {
 								continue;
@@ -1080,7 +1080,7 @@ void InteractiveGrid3D::add_custom_cell_data(int p_cell_index, godot::String p_c
 	godot::Ref<CustomCellData> custom_cell_data;
 
 	for (int index = 0; index < data.custom_cell_data.size(); index++) {
-		custom_cell_data = data.custom_cell_data.get(index);
+		custom_cell_data = data.custom_cell_data[index];
 
 		if (custom_cell_data.is_null()) {
 			godot::print_error("custom_cell_data is NULL at index: ", p_cell_index);
@@ -1108,7 +1108,7 @@ bool InteractiveGrid3D::has_custom_cell_data(int p_cell_index, godot::String p_c
 	godot::Ref<CustomCellData> custom_cell_data;
 
 	for (int index = 0; index < data.custom_cell_data.size(); index++) {
-		custom_cell_data = data.custom_cell_data.get(index);
+		custom_cell_data = data.custom_cell_data[index];
 
 		if (custom_cell_data.is_null()) {
 			godot::print_error("custom_cell_data is NULL at index: ", p_cell_index);
@@ -1136,7 +1136,7 @@ void InteractiveGrid3D::clear_custom_cell_data(int p_cell_index, godot::String p
 	godot::Ref<CustomCellData> custom_cell_data;
 
 	for (int index = 0; index < data.custom_cell_data.size(); index++) {
-		custom_cell_data = data.custom_cell_data.get(index);
+		custom_cell_data = data.custom_cell_data[index];
 
 		if (custom_cell_data.is_null()) {
 			godot::print_error("custom_cell_data is NULL at index: ", p_cell_index);
