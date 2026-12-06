@@ -1,7 +1,7 @@
 [![Interactive Grid GDExtension Godot Asset Library page](https://img.shields.io/static/v1?logo=godotengine&label=Interactive%20Grid%20GDExtension&color=478CBF&message=Latest)](https://godotengine.org/asset-library/asset/4372)
 ![GitHub Downloads](https://img.shields.io/github/downloads/antoinecharruel/interactive_grid_gdextension/total)
 [![Patreon](https://img.shields.io/badge/Patreon-Vivensoft-F96854?logo=patreon&logoColor=white)](https://www.patreon.com/c/vivensoft/)  
-[![Bitcoin](https://img.shields.io/static/v1?logo=bitcoin&label=Bitcoin&color=F7931A&message=Donation)](https://bitaps.com/bc1qz8g4mcmynmnt0fla5aweyl0jnncp959qnshhyd)
+[![Bitcoin](https://img.shields.io/static/v1?logo=bitcoin&label=Bitcoin&color=F7931A&message=Donation )](https://mempool.space/address/bc1q4hylxyzrjlnncxlvzfn3hefr0yf0wyf20tmd6e)
 [![Vivensoft on Itch.io](https://img.shields.io/badge/Itch.io-Vivensoft-FF5E5B?logo=itch.io&logoColor=white)](https://vivensoft.itch.io/)
 [![Instagram](https://img.shields.io/badge/Instagram-VSFT%20GameDev-E4405F?logo=instagram&logoColor=white)](https://www.instagram.com/vsftgamedev/)
 [![Join the Discord](https://img.shields.io/static/v1?logo=discord&label=Discord&color=7289DA&message=Vivensoft)](https://discord.gg/hZb9PGrrt9)
